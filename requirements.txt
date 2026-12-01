@@ -1,0 +1,10 @@
+feedparser==6.0.14
+lightgbm==4.7.0
+numpy==2.5.3
+pandas==3.0.6
+plotly==7.1.0
+requests==2.34.2
+scipy==1.18.1
+streamlit==1.65.0
+streamlit-autorefresh==1.0.1
+yfinance==1.7.0
