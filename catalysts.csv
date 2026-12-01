@@ -1,0 +1,18 @@
+date,heure,ticker,evenement,statut,source
+2026-10-07,20:00 Paris,MACRO,Minutes du FOMC (reunion 15-16/09),confirme,"fedratecalc.com + ForexFactory, recherche web 06/10"
+2026-10-12,apres cloture,MC.PA,LVMH CA T3 (reaction le 13/10),confirme,lvmh.com financial calendar
+2026-10-13,avant ouverture US,MACRO,Debut resultats banques US (JPM GS WFC C),probable,usage
+2026-10-14,07:00,ASML.AS,ASML resultats T3,a verifier (14/10 ou 15/10 selon sources),"ASML IR / marketscreener : sources divergentes, a re-verifier"
+2026-10-14,14:30 Paris,MACRO,CPI US septembre (8:30 ET),confirme,"fedratecalc.com, recherche web 06/10"
+2026-10-14,a verifier,LRCX,Lam Research resultats (equipementiers semis),a verifier,agregateur non officiel
+2026-10-15,a verifier,RI.PA,Pernod Ricard CA T1 2026-27,a verifier,ideal-investisseur
+2026-10-15,07:00 Paris (14:00 Taipei),MACRO,TSMC T3 (semis : ASML STM SOI),confirme,"investor.tsmc.com (call du 15/10/2026), recherche web 06/10"
+2026-10-16,17:30,MACRO,FIN DU JEU - echeance mensuelle options/futures (3e vendredi),confirme,reglement
+2026-10-19,a verifier,EL.PA,EssilorLuxottica CA T3 (hors fenetre),hors fenetre,marketscreener
+2026-10-22,a verifier,PUB.PA,Publicis T3 (hors fenetre),hors fenetre,investing
+2026-10-22,a verifier,DIM.PA,Sartorius Stedim 9 mois (hors fenetre),hors fenetre,recherche
+2026-10-27,apres cloture,TER,Teradyne resultats T3 (hors fenetre),hors fenetre,"nextearningsdate.com, recherche web 06/10"
+2026-10-28,a verifier,BN.PA,Danone CA T3 (hors fenetre),hors fenetre,Danone aide-memoire
+2026-10-29,avant ouverture,STMPA.PA,STMicro T3 (hors fenetre),hors fenetre,ST IR
+2026-10-29,apres cloture,WDC,Western Digital resultats (hors fenetre),hors fenetre,"tipranks, a confirmer"
+2026-11-18,a verifier,SOI.PA,Soitec S1 (hors fenetre),hors fenetre,Yahoo
